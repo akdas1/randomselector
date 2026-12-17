@@ -27,7 +27,7 @@ You're welcome to explore and try it out! It is provided "as is" without warrant
 
 ‣ &nbsp;&nbsp;[Tools](#tools)
 
-‣ &nbsp;&nbsp;[Copyright](#license-and-acknowledgements)
+‣ &nbsp;&nbsp;[License](#license--acknowledgements)
 
 ‣ &nbsp;&nbsp;[Privacy](#privacy)
 
