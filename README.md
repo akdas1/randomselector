@@ -41,7 +41,7 @@ get an item; clear, try again, or re-roll.
 
 ❑ **This or That** - The modern coin flip. Quickly input two choices to get one.
 
-## License and Acknowledgements
+## License & Acknowledgements
 
 Unless otherwise noted, the code and content of this project remain my original work and property. Third-party libraries, assets, and resources such as Font Awesome Icons remain the property of their respective owners and are subject to their own licenses.
 
