@@ -19,7 +19,6 @@ $\color{#20577E}\text{✦}$ Created and expanded for fun by [@akdas1](https://gi
 
 </details>
 
-✦
 You're welcome to explore and try it out! It is provided "as is" without warranties or guarantees. You're responsible for the choices you make using this tool.
 
 ### Appendix
