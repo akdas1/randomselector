@@ -25,11 +25,11 @@ You're welcome to explore and try it out! It is provided "as is" without warrant
 
 ‣ &nbsp;&nbsp;[About](#about)
 
-‣ &nbsp;&nbsp;[Tools](#-tools)
+‣ &nbsp;&nbsp;[Tools](#tools)
 
-‣ &nbsp;&nbsp;[Copyright](#-copyright)
+‣ &nbsp;&nbsp;[Copyright](#license-and-acknowledgements)
 
-‣ &nbsp;&nbsp;[Privacy](#privacy-︎)
+‣ &nbsp;&nbsp;[Privacy](#privacy)
 
 ## Tools
 ### Includes the following pages $\color{#EEEEEE}\text{↯}$
@@ -37,7 +37,7 @@ You're welcome to explore and try it out! It is provided "as is" without warrant
 ❑ **Item Picker** - The default selector tool. Input a custom list,
 get an item; clear, try again, or re-roll.
 
-❑ **Food Selector** - Single Button tool that randomly chooses different food and restaurant options.
+❑ **Food Selector** - Single-button tool that randomly chooses different food and restaurant options.
 
 ❑ **This or That** - The modern coin flip. Quickly input two choices to get one.
 
