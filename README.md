@@ -33,10 +33,10 @@ You're welcome to explore and try it out! It is provided "as is" without warrant
 ‣ &nbsp;&nbsp;[Privacy](#privacy-︎)
 
 ## Tools
-### Includes the following pages $\color{#F5BC02}\text{↯}$
+### Includes the following pages $\color{#EEEEEE}\text{↯}$
 
 ❑ **Item Picker** - The default selector tool. Input a custom list,
-get an item; clear the text field, try again, or re-click the button to re-roll.
+get an item; clear, try again, or re-roll.
 
 ❑ **Food Selector** - Single Button tool that randomly chooses different food and restaurant options.
 
