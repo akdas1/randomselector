@@ -32,7 +32,7 @@ You're welcome to explore and try it out! It is provided "as is" without warrant
 
 ‣ &nbsp;&nbsp;[Privacy](#privacy-︎)
 
-## ✎ Tools
+## Tools
 ### Includes the following pages $\color{#F5BC02}\text{↯}$
 
 ❑ **Item Picker** - The default selector tool. Input a custom list,
@@ -42,13 +42,13 @@ get an item; clear the text field, try again, or re-click the button to re-roll.
 
 ❑ **This or That** - The modern coin flip. Quickly input two choices to get one.
 
-## ■ Copyright
+## License and Acknowledgements
 
 Unless otherwise noted, the code and content of this project remain my original work and property. Third-party libraries, assets, and resources such as Font Awesome Icons remain the property of their respective owners and are subject to their own licenses.
 
-This repository is public for the sole purpose of transparency and showcasing my progress. **It is currently not offered under any general open source licenses.** This may or may not be subject to change.
+This repository is public solely for transparency and showcasing my progress. **It is currently not offered under any general open source licenses.** This may or may not be subject to change.
 
-## Privacy ☂︎
+## Privacy
 
 **This website does not collect, store, or share any personal data.** All selection functions run entirely within your local browser; none of your inputs are ever sent to or stored on a server.
 
